@@ -671,7 +671,7 @@ export default function ConnectToForgeAuditPage() {
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
-          <p>© {new Date().getFullYear()} {CONFIG.brandName}. All rights reserved.</p>
+          <p>© 2027 {CONFIG.brandName}. All rights reserved.</p>
           <p>100% Async Atlassian Connect-to-Forge Audits • White-Label Partner Sprints</p>
         </div>
       </footer>
