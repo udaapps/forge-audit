@@ -10,7 +10,7 @@ const CONFIG = {
   founderName: 'Udara',
   contactEmail: 'hello@aabready.com', // ඔබේ සැබෑ ඊමේල් ලිපිනය වෙනස් නම් මෙතන මාරු කරන්න
   githubUrl: 'https://github.com/udaapps',
-  formspreeEndpoint: '', // Formspree හැදුවාම ලින්ක් එක මෙතනට දමන්න (හිස්ව තිබුණත් email app එකෙන් වැඩ කරයි)
+  formspreeEndpoint: 'https://formspree.io/f/xoewzqgq', // Formspree හැදුවාම ලින්ක් එක මෙතනට දමන්න (හිස්ව තිබුණත් email app එකෙන් වැඩ කරයි)
   slotsAvailable: '4 Audit Slots Left — Jan 2027',
 };
 
